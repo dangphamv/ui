@@ -1,6 +1,6 @@
 {
   "name": "@dangphamv/ui",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "A React design language system built on shadcn/ui patterns: Radix, Tailwind CSS v4 and cva.",
   "license": "MIT",
   "author": "Danny Pham",
