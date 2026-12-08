@@ -1,0 +1,7 @@
+/* Precompiled stylesheet for apps that do not run Tailwind. No preflight, so it won't reset the host app. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "./theme.css";
+@source "../components";
+@source not "../components/**/*.test.tsx";
+@source not "../components/**/*.stories.tsx";
